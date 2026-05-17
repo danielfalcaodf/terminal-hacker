@@ -1,0 +1,30 @@
+{
+    "root": {
+        "type": "dir",
+        "children": {
+            "logs": {
+                "type": "dir",
+                "children": {
+                    "access.txt": {
+                        "type": "file",
+                        "content": "Log do acesso 032C... suspeita de invasão"
+                    }
+                }
+            },
+            "secrets.txt": {
+                "type": "file",
+                "content": "Mensagem criptografada: 01001000 01100001 01100011 01101011\nUse: decode \"secrets.txt\""
+            },
+            ".hidden": {
+                "type": "dir",
+                "children": {
+                    "ai-core.txt": {
+                        "type": "file",
+                        "content": "Parabéns! Você desbloqueou o núcleo da IA. Código: 1337"
+                    }
+                },
+                "locked": true
+            }
+        }
+    }
+}
